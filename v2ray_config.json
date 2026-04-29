@@ -1,0 +1,1 @@
+{"outbounds": [{"protocol": "vmess","settings": {"vnext": [{"address": "your_server_address","port": 10086,"users": [{"id": "your_uuid","alterId": 64}]}]}}]}
